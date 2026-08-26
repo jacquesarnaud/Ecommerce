@@ -1,0 +1,38 @@
+# Environnement virtuel
+venv/
+env/
+.env/
+.venv/
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+
+# Fichiers statiques générés
+staticfiles/
+static/
+
+# Médias uploadés
+media/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
